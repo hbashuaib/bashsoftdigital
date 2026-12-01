@@ -205,6 +205,40 @@
       "about": "About",
       "learn": "Learn how",
       "journey": "can transform your digital journey."
+    },
+    "bashdafterPage": {
+      "keyFeatures": "Key Features",
+
+      "customers": "Customers",
+      "customersDesc": "Manage customer balances and history.",
+
+      "purchases": "Purchases",
+      "purchasesDesc": "Record purchases quickly and accurately.",
+
+      "payments": "Payments",
+      "paymentsDesc": "Track payments and customer debts.",
+
+      "inventory": "Inventory",
+      "inventoryDesc": "Monitor stock levels and movements.",
+
+      "whatsapp": "WhatsApp Sharing",
+      "whatsappDesc": "Share customer statements instantly.",
+
+      "pdf": "PDF Statements",
+      "pdfDesc": "Generate professional customer account statements.",
+
+      "voice": "Voice Input",
+      "voiceDesc": "Record purchases using voice commands.",
+
+      "languages": "Arabic & English",
+      "languagesDesc": "Full bilingual support.",
+
+      "multishop": "Multi-Shop",
+      "multishopDesc": "Manage multiple shops securely.",
+
+      "betaVersion": "Beta Version",
+      "downloadApk": "Download APK",
+      "androidPackage": "Android Application Package"
     }
   },  
 
@@ -629,5 +663,5 @@
     "facebook": "Facebook",
     "instagram": "Instagram",
     "whatsapp": "WhatsApp"
-  }
+  }  
 }

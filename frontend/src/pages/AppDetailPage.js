@@ -80,8 +80,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>👥 Customers</h5>
-                          <p>Manage customer balances and history.</p>
+                          <h5>👥 {t("apps.bashdafterPage.customers")}</h5>
+                          <p>{t("apps.bashdafterPage.customersDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -89,8 +89,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>🛒 Purchases</h5>
-                          <p>Record purchases quickly and accurately.</p>
+                          <h5>🛒 {t("apps.bashdafterPage.purchases")}</h5>
+                          <p>{t("apps.bashdafterPage.purchasesDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -98,8 +98,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>💳 Payments</h5>
-                          <p>Track payments and customer debts.</p>
+                          <h5>💳 {t("apps.bashdafterPage.payments")}</h5>
+                          <p>{t("apps.bashdafterPage.paymentsDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -107,8 +107,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>📦 Inventory</h5>
-                          <p>Monitor stock levels and movements.</p>
+                          <h5>📦 {t("apps.bashdafterPage.inventory")}</h5>
+                          <p>{t("apps.bashdafterPage.inventoryDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -116,8 +116,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>📱 WhatsApp</h5>
-                          <p>Share customer statements instantly.</p>
+                          <h5>📱 {t("apps.bashdafterPage.whatsapp")}</h5>
+                          <p>{t("apps.bashdafterPage.whatsappDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -125,8 +125,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>📄 PDF Reports</h5>
-                          <p>Generate professional customer statements.</p>
+                          <h5>📄 {t("apps.bashdafterPage.pdf")}</h5>
+                          <p>{t("apps.bashdafterPage.pdfDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -134,8 +134,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>🎤 Voice Input</h5>
-                          <p>Record purchases using voice commands.</p>
+                          <h5>🎤 {t("apps.bashdafterPage.voice")}</h5>
+                          <p>{t("apps.bashdafterPage.voiceDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -143,8 +143,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>🌐 Arabic & English</h5>
-                          <p>Full bilingual support.</p>
+                          <h5>🌐 {t("apps.bashdafterPage.languages")}</h5>
+                          <p>{t("apps.bashdafterPage.languagesDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -152,8 +152,8 @@ export default function AppDetailPage() {
                     <Col md={4} className="mb-3">
                       <Card className="h-100 text-center">
                         <Card.Body>
-                          <h5>🏪 Multi-Shop</h5>
-                          <p>Manage multiple shops securely.</p>
+                          <h5>🏪 {t("apps.bashdafterPage.multishop")}</h5>
+                          <p>{t("apps.bashdafterPage.multishopDesc")}</p>
                         </Card.Body>
                       </Card>
                     </Col>
@@ -179,7 +179,7 @@ export default function AppDetailPage() {
             {app.id === "bashdafter" && (
               <Card className="custom-card shadow-sm border-primary mt-3">
                 <Card.Body className="text-center">
-                  <h5>🚀 Beta Version</h5>
+                  <h5>🚀 {t("apps.bashdafterPage.betaVersion")}</h5>
 
                   <p>{app.version}</p>
 
@@ -187,11 +187,11 @@ export default function AppDetailPage() {
                     href={app.downloadUrl}
                     className="btn btn-primary w-100"
                   >
-                    Download APK
+                    {t("apps.bashdafterPage.downloadApk")}
                   </a>
 
                   <small className="text-muted d-block mt-2">
-                    Android Application Package
+                    {t("apps.bashdafterPage.androidPackage")}
                   </small>
                 </Card.Body>
               </Card>
