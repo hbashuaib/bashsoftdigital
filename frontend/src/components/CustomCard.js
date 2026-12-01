@@ -21,7 +21,7 @@ export default function CustomCard({
 
   return (
     <Card
-      className={`custom-card h-100 shadow-sm ${
+      className={`custom-card shadow-sm ${
         isWide ? "custom-card-wide" : ""
       } ${isDetail ? "custom-card-detail" : ""}`}
     >
