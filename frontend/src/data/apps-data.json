@@ -106,6 +106,36 @@
       "screenshots": ["bashmotors-1.jpg", "bashmotors-2.jpg", "bashmotors-3.jpg"],
       "link": "/apps/bashmotors",
       "cta": "Learn More"
-    }
+    },
+    {
+    "id": "bashdafter",
+    "title": "BashDafter",
+    "description": "A bilingual smart customer credit notebook designed for small businesses and shops, supporting customers, purchases, payments, inventory, reports, and voice-based transaction recording.",
+    "benefits": [
+      "Replace paper credit notebooks with a professional digital solution",
+      "Track customer balances and payment history instantly",
+      "Arabic and English support",
+      "Voice purchase recording for faster data entry"
+    ],
+    "features": [
+      "Customer management",
+      "Purchase and payment tracking",
+      "Inventory management",
+      "Voice purchase recording",
+      "Business reports and statements",
+      "Multi-shop architecture"
+    ],
+    "targets": [
+      "Small grocery stores",
+      "Retail shops",
+      "Wholesale businesses",
+      "Family businesses",
+      "Shop owners managing customer credit accounts"
+    ],
+    "image": "bashdafter.jpg",
+    "screenshots": [],
+    "link": "/apps/bashdafter",
+    "cta": "Download Beta"
+  }
   ]
 }
