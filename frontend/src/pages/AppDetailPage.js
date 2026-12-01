@@ -86,6 +86,26 @@ export default function AppDetailPage() {
                 </Card.Text>
               </Card.Body>
             </Card>
+            {app.id === "bashdafter" && (
+              <Card className="custom-card shadow-sm border-primary mt-3">
+                <Card.Body className="text-center">
+                  <h5>🚀 Beta Version</h5>
+
+                  <p>{app.version}</p>
+
+                  <a
+                    href={app.downloadUrl}
+                    className="btn btn-primary w-100"
+                  >
+                    Download APK
+                  </a>
+
+                  <small className="text-muted d-block mt-2">
+                    Android Application Package
+                  </small>
+                </Card.Body>
+              </Card>
+            )}
           </Col>
         </Row>
       </Container>
