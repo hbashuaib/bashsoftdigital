@@ -71,6 +71,96 @@ export default function AppDetailPage() {
               cta={t("apps.learnMore")}
               variant="detail"
             />
+            {app.id === "bashdafter" && (
+              <Card className="custom-card shadow-sm mt-4">
+                <Card.Body>
+                  <h4 className="mb-4">Key Features</h4>
+
+                  <Row>
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>👥 Customers</h5>
+                          <p>Manage customer balances and history.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>🛒 Purchases</h5>
+                          <p>Record purchases quickly and accurately.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>💳 Payments</h5>
+                          <p>Track payments and customer debts.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>📦 Inventory</h5>
+                          <p>Monitor stock levels and movements.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>📱 WhatsApp</h5>
+                          <p>Share customer statements instantly.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>📄 PDF Reports</h5>
+                          <p>Generate professional customer statements.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>🎤 Voice Input</h5>
+                          <p>Record purchases using voice commands.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>🌐 Arabic & English</h5>
+                          <p>Full bilingual support.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+
+                    <Col md={4} className="mb-3">
+                      <Card className="h-100 text-center">
+                        <Card.Body>
+                          <h5>🏪 Multi-Shop</h5>
+                          <p>Manage multiple shops securely.</p>
+                        </Card.Body>
+                      </Card>
+                    </Col>
+                  </Row>
+                </Card.Body>
+              </Card>
+            )}
           </Col>
 
           {/* Side Card */}
