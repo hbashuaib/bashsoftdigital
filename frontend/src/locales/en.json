@@ -167,7 +167,35 @@
         "3": "Motor enthusiasts exploring cars and services"
       }
     },
-     "notFound": {
+    "bashdafter": {
+      "title": "BashDafter",
+      "description": "A bilingual smart customer credit notebook designed for small businesses and shops, supporting customers, purchases, payments, inventory, reports, and voice-based transaction recording.",
+
+      "benefits": [
+        "Replace paper credit notebooks with a professional digital solution",
+        "Track customer balances and payment history instantly",
+        "Arabic and English language support",
+        "Voice purchase recording for faster transaction entry"
+      ],
+
+      "features": [
+        "Customer management",
+        "Purchase and payment tracking",
+        "Inventory management",
+        "Voice purchase recording",
+        "Business reports and statements",
+        "Multi-shop support"
+      ],
+
+      "targets": [
+        "Small grocery stores",
+        "Retail shops",
+        "Wholesale businesses",
+        "Family businesses",
+        "Shop owners managing customer credit accounts"
+      ]
+    },
+    "notFound": {
       "title": "Application Not Found",
       "description": "The application you are looking for does not exist."
     },    
