@@ -22,7 +22,7 @@
         "Individuals who want a secure alternative to cloud-based messengers"
       ],
       "image": "bashchat.jpg",
-      "screenshots": ["bashchat-1.jpg", "bashchat-2.jpg", "bashchat-3.jpg"],
+      "screenshots": [],
       "link": "/apps/bashchat",
       "cta": "Learn More"
     },
@@ -49,7 +49,7 @@
         "Individuals wanting a Netflix-style experience offline"
       ],
       "image": "bashflex.jpg",
-      "screenshots": ["bashflex-1.jpg", "bashflex-2.jpg"],
+      "screenshots": [],
       "link": "/apps/bashflex",
       "cta": "Learn More"
     },
@@ -76,7 +76,7 @@
         "Organizations needing integrated reporting"
       ],
       "image": "bashkart.jpg",
-      "screenshots": ["bashkart-1.jpg", "bashkart-2.jpg"],
+      "screenshots": [],
       "link": "/apps/bashkart",
       "cta": "Learn More"
     },
@@ -103,7 +103,7 @@
         "Motor enthusiasts exploring cars and services"
       ],
       "image": "bashmotors.jpg",
-      "screenshots": ["bashmotors-1.jpg", "bashmotors-2.jpg", "bashmotors-3.jpg"],
+      "screenshots": [],
       "link": "/apps/bashmotors",
       "cta": "Learn More"
     },
@@ -133,7 +133,69 @@
       "Shop owners managing customer credit accounts"
     ],
     "image": "bashdafter.jpg",
-    "screenshots": [],
+    "screenshots": {
+      "en": [
+        "bashdafter_en-1.jpg",
+        "bashdafter_en-2.jpg",
+        "bashdafter_en-3.jpg",
+        "bashdafter_en-4.jpg",
+        "bashdafter_en-5.jpg"
+      ],
+      "ar": [
+        "bashdafter_ar-1.jpg",
+        "bashdafter_ar-2.jpg",
+        "bashdafter_ar-3.jpg",
+        "bashdafter_ar-4.jpg",
+        "bashdafter_ar-5.jpg"
+      ]
+    },
+    "screenshotCaptions": {
+      "en": [
+        {
+          "title": "Dashboard Overview",
+          "description": "Monitor customers, balances, purchases, and business performance from a single screen."
+        },
+        {
+          "title": "Customer Management",
+          "description": "Maintain customer records, balances, and transaction history efficiently."
+        },
+        {
+          "title": "Customer Statements",
+          "description": "Generate detailed account statements and share them through WhatsApp or PDF."
+        },
+        {
+          "title": "Voice Purchase Recording",
+          "description": "Record customer purchases quickly using Arabic voice input."
+        },
+        {
+          "title": "Smart Voice Recognition",
+          "description": "Convert spoken purchases into transaction records instantly."
+        }
+      ],
+
+      "ar": [
+        {
+          "title": "لوحة التحكم",
+          "description": "متابعة العملاء والأرصدة والمشتريات وأداء النشاط التجاري من شاشة واحدة."
+        },
+        {
+          "title": "إدارة العملاء",
+          "description": "إدارة سجلات العملاء والأرصدة وسجل العمليات بسهولة."
+        },
+        {
+          "title": "كشف حساب العميل",
+          "description": "إنشاء ومشاركة كشوف الحساب عبر واتساب أو بصيغة PDF."
+        },
+        {
+          "title": "تسجيل المشتريات بالصوت",
+          "description": "إدخال المشتريات بسرعة باستخدام الأوامر الصوتية العربية."
+        },
+        {
+          "title": "التعرف الذكي على الصوت",
+          "description": "تحويل المشتريات المنطوقة إلى سجلات معاملات بشكل فوري."
+        }
+      ]
+    },
     "version": "1.0.0 Build4",
     "downloadUrl": "/downloads/BashDafter-v1.0.0-Build4.apk",
     "link": "/apps/bashdafter",

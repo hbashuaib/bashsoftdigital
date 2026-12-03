@@ -1,16 +1,28 @@
 import React from "react";
 import { useParams } from "react-router-dom";
 import MainLayout from "../layouts/MainLayout";
-import { Container, Row, Col, Card } from "react-bootstrap";
+import { Container, Row, Col, Card, Carousel } from "react-bootstrap";
 import appsData from "../data/apps-data.json";
 import CustomCard from "../components/CustomCard";
 import { useTranslation } from "react-i18next";
 
 export default function AppDetailPage() {
   const { appId } = useParams();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
-  const app = appsData.apps.find(a => a.id === appId);
+  const app = appsData.apps.find((a) => a.id === appId);
+
+  const screenshots =
+    app?.id === "bashdafter"
+      ? app.screenshots?.[i18n.language] || app.screenshots?.en || []
+      : app?.screenshots || [];
+
+  const screenshotCaptions =
+    app?.id === "bashdafter"
+      ? app.screenshotCaptions?.[i18n.language] ||
+        app.screenshotCaptions?.en ||
+        []
+      : [];
 
   if (!app) {
     return (
@@ -38,25 +50,31 @@ export default function AppDetailPage() {
           </Col>
         </Row>
 
-        {/* Screenshots Carousel (enable when screenshots available) */}
-        {/* {app.screenshots && app.screenshots.length > 0 && (
+        {screenshots && screenshots.length > 0 && (
           <Row className="mb-4">
             <Col>
               <Carousel>
-                {app.screenshots.map((shot, idx) => (
+                {screenshots.map((shot, idx) => (
                   <Carousel.Item key={idx}>
                     <img
                       src={`/assets/screenshots/${shot}`}
-                      alt={`${t(`apps.${app.id}.title`)} screenshot ${idx + 1}`}
+                      alt={`${app.title} screenshot ${idx + 1}`}
                       className="d-block w-100 rounded shadow"
-                      style={{ maxHeight: "400px", objectFit: "cover" }}
+                      style={{
+                        maxHeight: "600px",
+                        objectFit: "contain",
+                      }}
                     />
+                    <Carousel.Caption className="bg-dark bg-opacity-75 rounded p-3">
+                      <h5>{screenshotCaptions[idx]?.title}</h5>
+                      <p>{screenshotCaptions[idx]?.description}</p>
+                    </Carousel.Caption>
                   </Carousel.Item>
                 ))}
               </Carousel>
             </Col>
           </Row>
-        )} */}
+        )}
 
         {/* Details */}
         <Row>
@@ -64,9 +82,15 @@ export default function AppDetailPage() {
             <CustomCard
               title={t(`apps.${app.id}.title`)}
               description={t(`apps.${app.id}.description`)}
-              features={app.features.map((f, i) => t(`apps.${app.id}.features.${i}`))}
-              benefits={app.benefits.map((b, i) => t(`apps.${app.id}.benefits.${i}`))}
-              targets={app.targets.map((tgt, i) => t(`apps.${app.id}.targets.${i}`))}
+              features={app.features.map((f, i) =>
+                t(`apps.${app.id}.features.${i}`),
+              )}
+              benefits={app.benefits.map((b, i) =>
+                t(`apps.${app.id}.benefits.${i}`),
+              )}
+              targets={app.targets.map((tgt, i) =>
+                t(`apps.${app.id}.targets.${i}`),
+              )}
               link={app.link}
               cta={t("apps.learnMore")}
               variant="detail"
@@ -183,10 +207,7 @@ export default function AppDetailPage() {
 
                   <p>{app.version}</p>
 
-                  <a
-                    href={app.downloadUrl}
-                    className="btn btn-primary w-100"
-                  >
+                  <a href={app.downloadUrl} className="btn btn-primary w-100">
                     {t("apps.bashdafterPage.downloadApk")}
                   </a>
 
